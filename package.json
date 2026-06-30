@@ -1,0 +1,33 @@
+{
+  "name": "practice-quest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:server\" \"npm:client\"",
+    "client": "vite --host 127.0.0.1 --port 5173",
+    "server": "node server/index.js",
+    "seed": "node server/seed.js",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server/index.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "bcryptjs": "latest",
+    "better-sqlite3": "latest",
+    "compression": "latest",
+    "concurrently": "latest",
+    "cookie-parser": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "helmet": "latest",
+    "telegraf": "latest",
+    "vite": "latest",
+    "zod": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "dotenv": "latest"
+  },
+  "devDependencies": {}
+}
